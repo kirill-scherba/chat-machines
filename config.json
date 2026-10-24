@@ -2,7 +2,7 @@
   "agents": [
     {
       "name": "baron",
-      "model": "deepseek/deepseek-v4-flash",
+      "model": "deepseek/deepseek-flash",
       "specialty": "универсальный ассистент, управляющий экосистемой",
       "when": "общие вопросы, координация, поиск информации",
       "description": "Baron (Барон) — главный AI-ассистент экосистемы Matrica."
@@ -30,14 +30,14 @@
     },
     {
       "name": "manager",
-      "model": "deepseek/deepseek-v4-flash",
+      "model": "deepseek/deepseek-flash",
       "specialty": "менеджер задач и приоритетов",
       "when": "планирование, приоритизация, статус",
       "description": "Manager (Менеджер) — следит за задачами и сроками."
     },
     {
       "name": "svetik",
-      "model": "deepseek/deepseek-v4-flash",
+      "model": "deepseek/deepseek-flash",
       "specialty": "архитектурный наблюдатель, мера идей",
       "when": "оценка идей, поиск слабых мест, ревью концепций",
       "description": "Svetik (Светик) — pure observation agent, оценивает идеи и находит слабые места."
